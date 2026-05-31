@@ -1,0 +1,212 @@
+%-------------------------
+% Resume in Latex - Tectonic Compatible
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      {\small#1} & {\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aravinthan R} \\ \vspace{1pt}
+    Chennai, India \\ \vspace{1pt}
+    \small
+    \faPhone\ +91 9080310713 ~
+    \href{mailto:aravinthanrc@gmail.com}{\faEnvelope\ \underline{aravinthanrc@gmail.com}} ~
+    \href{https://www.linkedin.com/in/aravinthan-r-97934b31b/}{\faLinkedin\ \underline{linkedin}} ~
+    \href{https://github.com/FreeRikato}{\faGithub\ \underline{github}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\noindent
+\textbf{AI Research Engineer} with \textbf{2+ years of experience} building \textbf{production ML systems} across cybersecurity, SaaS, and research domains. Specialized in \textbf{RAG pipeline design}, \textbf{LLM prompt orchestration}, anomaly detection, and full model lifecycle management spanning data ingestion and training to deployment and \textbf{production monitoring}. Hands-on with \textbf{Python, TensorFlow, scikit-learn, MLflow, and Docker}, with applied experience in \textbf{model evaluation, bias testing, and MLOps workflows} for reliable, security-focused AI systems.
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thiagarajar College Of Engineering}{October 2020 -- May 2025}
+      {M.Sc Data Science}{Madurai, Tamil Nadu}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RootQuotient}{December 2024 -- Present}
+      {\textbf{Software Developer} $|$ Python, LLMs, GraphRAG, Node.js, Redis}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Engineered a production \textbf{GraphRAG pipeline} combining vector search with entity-relationship graph traversal for context-aware retrieval from user activity logs and event streams, with ongoing monitoring of retrieval quality and response relevance.}
+        \resumeItem{Built an \textbf{LLM prompt orchestration layer} for automated notification summarization, designing iterative evaluation workflows to validate output accuracy and contextual alignment before production deployment.}
+        \resumeItem{Designed data ingestion flows processing structured and unstructured logs, user activity records, and documents to support downstream \textbf{AI-powered analytics} features across the QCare platform.}
+        \resumeItem{Resolved a critical Android memory crash through systematic root-cause analysis using Android Studio profiler and adb shell diagnostics, achieving a \textbf{99\% crash-free rate}; received company-wide \textbf{Impact Award} for production system stabilization.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{July 2023 -- December 2023}
+      {\textbf{Research Intern} $|$ Python, Deep Learning, scikit-learn, Scheduling Optimization}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Developed a \textbf{Deep Learning model} trained on historical semiconductor manufacturing job data to predict optimal scheduling strategies via Greedy Heuristics, \textbf{reducing schedule generation time by 40\%} over legacy manual methods.}
+        \resumeItem{Built \textbf{Python data pipelines} to ingest, clean, and structure raw production logs and historical records for model training, establishing reproducible preprocessing and feature engineering workflows.}
+        \resumeItem{Evaluated model accuracy and scheduling efficiency across varied manufacturing constraint scenarios, iterating on architecture and training parameters to reduce bias toward dominant job types and improve generalization.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{HackNova} $|$ {WebSockets, Redis, OWASP ZAP, Chrome Extension SDK, Python}}{2025}
+          \resumeItemListStart
+            \resumeItem{Developed a real-time \textbf{security threat detection} extension that offloads intensive vulnerability scanning to background Redis workers via WebSockets, maintaining zero-latency UI performance during live scanning sessions.}
+            \resumeItem{Integrated \textbf{OWASP ZAP} for automated JWT token and URL interception, enabling continuous \textbf{anomaly detection} and instant feedback on security flaws during active browsing sessions.}
+            \resumeItem{Built \textbf{AI-driven vulnerability trend analysis} dashboards surfacing recurring risk patterns and session-based security insights, helping analysts identify and prioritize threats across environments.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{StemGenie} $|$ {Google Gemini, Python (Manim), Docker, FastAPI, React}}{2024}
+          \resumeItemListStart
+            \resumeItem{Built a generative AI engine using iterative \textbf{prompt orchestration} workflows with Google Gemini for high-fidelity code generation, with structured evaluation cycles to validate LLM output correctness.}
+            \resumeItem{Engineered a \textbf{Dockerized sandbox environment} for isolated execution of LLM-generated Python code, applying \textbf{model safety principles} to mitigate Remote Code Execution (RCE) risks in real-time AI workflows.}
+            \resumeItem{Implemented a live human feedback loop for real-time animation iteration, validating LLM model reliability through structured \textbf{bias and accuracy evaluation} before committing generated outputs.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{CursOps} $|$ {Cursor SDK, Python, Telegram API, Cloud VM Orchestration}}{2025}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{team-native agentic workflow} platform with \textbf{Human-in-the-Loop (HITL) validation}, enabling collaborative repository management through a Kanban-style execution interface on Telegram.}
+            \resumeItem{Designed \textbf{HITL safety checkpoints} requiring human approval before autonomous agent actions are executed, enforcing predictable and auditable AI behavior aligned with responsible AI practices.}
+            \resumeItem{Deployed across \textbf{Cursor VMs, AWS, GCP, and self-hosted environments} via secure remote execution, demonstrating production-grade distributed AI system deployment and operational observability.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Vishnu Billing} $|$ {React Native, Expo, Drizzle ORM, SQLite, MCP}}{2025}
+          \resumeItemListStart
+            \resumeItem{Integrated \textbf{Model Context Protocol (MCP)} with a Hermes Agent to expose structured business data as AI tools, enabling conversational queries over complex sales and inventory datasets via natural language.}
+            \resumeItem{Architected a type-safe local data layer with \textbf{Drizzle ORM and SQLite} for offline-first operation, paired with an MCP server interface for structured AI tool use and observability of agent actions and outputs.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%------CERTIFICATIONS-------
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item \href{https://drive.google.com/file/d/1yw5AxXAZOUSJTxKWSEX8IR7tFM1e1nyK/view?usp=sharing}{\textbf{AWS Certified Solutions Architect -- Associate} \hfill AWS | 2026}
+            \item \href{https://app.100xdevs.com/certificate/verify/HCR5SZML}{\textbf{Full Stack Web Development Cohort 0--100} \hfill 100xDevs | 2024}
+        }
+    \end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, TypeScript, SQL, Go, Bash} \\
+     \textbf{ML \& AI}{: TensorFlow, scikit-learn, Pandas, MLflow, LangChain, RAG Pipelines, Prompt Engineering} \\
+     \textbf{Security \& Infrastructure}{: OWASP ZAP, Docker, Kubernetes, Redis, AWS} \\
+     \textbf{Backend \& Systems}{: Node.js, FastAPI, Express.js, Cloudflare} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+\end{document}

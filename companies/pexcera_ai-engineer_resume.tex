@@ -1,0 +1,208 @@
+%-------------------------
+% Resume in Latex - Tectonic Compatible
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      {\small#1} & {\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aravinthan R} \\ \vspace{1pt}
+    Chennai, India \\ \vspace{1pt}
+    \small
+    \faPhone\ +91 9080310713 ~
+    \href{mailto:aravinthanrc@gmail.com}{\faEnvelope\ \underline{aravinthanrc@gmail.com}} ~
+    \href{https://www.linkedin.com/in/aravinthan-r-97934b31b/}{\faLinkedin\ \underline{linkedin}} ~
+    \href{https://github.com/FreeRikato}{\faGithub\ \underline{github}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\noindent
+\textbf{AI/ML Engineer} with an \textbf{M.Sc in Data Science} and hands-on experience \textbf{fine-tuning open-weight LLMs} (Llama 3) using \textbf{LoRA via Unsloth}, writing \textbf{PyTorch training pipelines from scratch}, and building \textbf{FastAPI inference services}; fluent in Python and an \textbf{Arch Linux daily driver}. Understands transformers from first principles, having read ``Attention Is All You Need,'' and is proficient with the \textbf{Hugging Face ecosystem} (transformers, PEFT, datasets) and quantized model serving. Has read the original \textbf{DPO} paper and understands why it achieves more stable alignment than \textbf{RLHF} by eliminating the separately trained reward model, reflecting a habit of reading ML research and turning key ideas into working code. Drawn to applied AI in education where model quality directly shapes how students learn.
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thiagarajar College Of Engineering}{October 2020 -- May 2025}
+      {M.Sc Data Science}{Madurai, Tamil Nadu}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RootQuotient}{December 2024 -- Present}
+      {\textbf{Software Developer} $|$ Node.js, LLMs, GraphRAG, Redis, React Native}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Integrated a \textbf{GraphRAG}-based chatbot combining vector search with entity relationship graphs to deliver context-aware responses from interconnected user activity, gameplay, and engagement data; wrote retrieval quality benchmarks to validate context accuracy.}
+        \resumeItem{Implemented an \textbf{LLM-driven automation system} for PlayPixo generating personalized notification summaries, improving user re-engagement through context-aware hooks.}
+        \resumeItem{Optimized REST APIs with strategic caching, reducing response times by 30\%; received the \textbf{Impact Award} for resolving a critical Android memory crash via deep-dive profiling, achieving a 99\% crash-free rate.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{July 2023 -- December 2023}
+      {\textbf{Research Intern} $|$ Python, PyTorch, Deep Learning, Scheduling Optimization}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Wrote a \textbf{PyTorch training pipeline from scratch} to train a Deep Learning model on historical semiconductor job data, predicting optimal Greedy Heuristic scheduling strategies and reducing schedule generation time by 40\% over legacy manual methods.}
+        \resumeItem{Built automated Python evaluation scripts to benchmark model predictions against ground-truth schedules, measuring accuracy across varying constraint complexity levels.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{DermAI} $|$ {Python, PyTorch, Hugging Face (PEFT, datasets), Unsloth, Llama 3, CNN, FastAPI}}{2024}
+          \resumeItemListStart
+            \resumeItem{Fine-tuned \textbf{Llama 3 8B} end-to-end using \textbf{LoRA via Unsloth} on a curated medical dermatology dataset, leveraging the \textbf{Hugging Face PEFT and datasets} libraries for data preprocessing and adapter training.}
+            \resumeItem{Trained a \textbf{CNN in PyTorch} for image-based skin condition classification and integrated the fine-tuned LLM as a conversational diagnostic chatbot; wrote an automated evaluation pipeline benchmarking model accuracy on a held-out test set.}
+            \resumeItem{Exported the adapter to \textbf{GGUF} format for quantized inference and served it via a \textbf{FastAPI} endpoint, trading off response latency against hosting cost.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{StemGenie} $|$ {Google Gemini, Python (Manim), Docker, React}}{2024}
+          \resumeItemListStart
+            \resumeItem{Built a generative video engine that translates natural language into advanced mathematical animations using \textbf{Manim} and Google Gemini with iterative prompting for high-fidelity code generation.}
+            \resumeItem{Engineered a \textbf{Dockerized sandbox} to execute LLM-generated Python code in total isolation, mitigating RCE risks; integrated a live Browser IDE for real-time animation refinement.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{CursOps} $|$ {Cursor SDK, Python, Telegram API, Cloud VM Orchestration}}{2025}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{team-native agentic workflow} platform for Telegram with Human-in-the-Loop (\textbf{HITL}) validation, enabling collaborative repository management through a Kanban-style execution interface.}
+            \resumeItem{Architected flexible deployment supporting \textbf{Cursor Cloud VMs}, AWS/GCP instances, and self-hosted environments via secure remote execution.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Mimir} $|$ {Python, Chrome Extension SDK, React, PDF.js, IndexedDB}}{2025}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{batch text extraction} pipeline spanning YouTube transcripts, Reddit threads, PDFs, and web pages with specialized platform-aware parsers -- directly applicable to curating fine-tuning datasets from educational content sources.}
+            \resumeItem{Implemented \textbf{concurrent extraction pipelines} with LRU-eviction caching and multi-format export (plain text, structured JSON), enabling efficient bulk dataset collection at scale.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%------CERTIFICATIONS-------
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item \href{https://drive.google.com/file/d/1yw5AxXAZOUSJTxKWSEX8IR7tFM1e1nyK/view?usp=sharing}{\textbf{AWS Certified Solutions Architect -- Associate} \hfill AWS | 2026}
+            \item \href{https://app.100xdevs.com/certificate/verify/HCR5SZML}{\textbf{Full Stack Web Development Cohort 0--100} \hfill 100xDevs | 2024}
+        }
+    \end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, TypeScript, SQL, Go, Bash} \\
+     \textbf{ML/DL \& Fine-Tuning}{: PyTorch, TensorFlow, Hugging Face (transformers, PEFT, datasets), Unsloth, LoRA, Scikit-Learn, Pandas, MLflow} \\
+     \textbf{Model Serving \& Quantization}{: FastAPI, GGUF quantization, Docker, LangChain} \\
+     \textbf{Backend \& Cloud}{: Node.js, Express.js, Redis, Kubernetes, AWS, Cloudflare} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+\end{document}

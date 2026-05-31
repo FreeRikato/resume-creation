@@ -1,0 +1,215 @@
+%-------------------------
+% Resume in Latex - Tectonic Compatible
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      {\small#1} & {\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aravinthan R} \\ \vspace{1pt}
+    Chennai, India \\ \vspace{1pt}
+    \small
+    \faPhone\ +91 9080310713 ~
+    \href{mailto:aravinthanrc@gmail.com}{\faEnvelope\ \underline{aravinthanrc@gmail.com}} ~
+    \href{https://www.linkedin.com/in/aravinthan-r-97934b31b/}{\faLinkedin\ \underline{linkedin}} ~
+    \href{https://github.com/FreeRikato}{\faGithub\ \underline{github}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\noindent
+\textbf{Full-Stack AI Engineer} with \textbf{2+ years of experience} building and deploying \textbf{Generative AI applications and AI agents} on Azure across SaaS, education, and supply chain domains. Specialized in \textbf{LLM integration, prompt orchestration, and function calling}, with hands-on experience in \textbf{RAG systems using Semantic Kernel and Qdrant vector search}. Proficient in \textbf{Azure CI/CD, Azure Container Apps, AKS, and Azure Monitor} with strong full-stack depth across React, Node.js, FastAPI, and \textbf{MCP-based agent tooling}. Operates autonomously from concept to deployment with a strong bias toward reliability, security, and measurable impact.
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thiagarajar College Of Engineering}{October 2020 -- May 2025}
+      {M.Sc Data Science}{Madurai, Tamil Nadu}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RootQuotient}{December 2024 -- Present}
+      {\textbf{Software Developer} $|$ Node.js, LLMs, Qdrant, Redis, React Native, Azure}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Architected \textbf{Azure DevOps CI/CD pipelines} covering build, test, and deployment of containerized services to \textbf{Azure Container Apps} and \textbf{Azure Web Apps} via \textbf{Azure Container Registry (ACR)}, with managed AKS workloads and Azure SQL database provisioning across staging and production environments.}
+        \resumeItem{Built a \textbf{GraphRAG-powered chatbot} for QCare using \textbf{Qdrant} vector search (deployed as a Docker service and orchestrated via Docker Compose) combined with entity relationship graphs, delivering context-aware responses from interconnected user activity logs and documents.}
+        \resumeItem{Established production observability using \textbf{Azure Monitor Logs and Log Analytics}, configuring dashboards and alerts for API latency, error rates, and infrastructure health across all deployed services.}
+        \resumeItem{Architected a \textbf{React Native--Unity bi-directional bridge} for the PlayPixo educational app, enabling seamless state synchronization between native mobile UI and heavy Unity game assets on iOS and Android.}
+        \resumeItem{Optimized Node.js REST APIs via strategic \textbf{Redis caching}, reducing response times by 30\%; received the company-wide \textbf{Impact Award} for achieving a 99\% crash-free rate through deep-dive Android memory profiling and root-cause analysis.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{July 2023 -- December 2023}
+      {\textbf{Research Intern} $|$ Python, Deep Learning, Scheduling Optimization}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Researched dynamic scheduling methodologies for semiconductor diffusion furnaces, modeling complex manufacturing constraints to optimize production throughput.}
+        \resumeItem{Developed a \textbf{Deep Learning model} to analyze historical job data and predict optimal scheduling strategies using Greedy Heuristics, reducing schedule generation time by 40\% over legacy manual methods.}
+        \resumeItem{Built Python automations for dynamic personalized certificate generation and event card creation, streamlining bulk asset generation workflows for institutional events.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{DermAI} $|$ {Semantic Kernel, PyTorch, Hugging Face, Unsloth, LoRA, Llama 3 8B, FastAPI, GGUF}}{2026}
+          \resumeItemListStart
+            \resumeItem{Implemented a \textbf{Semantic Kernel-powered RAG pipeline} to index and retrieve grounded dermatology knowledge from curated medical datasets, enabling citation-aware, context-rich diagnostic responses.}
+            \resumeItem{Fine-tuned \textbf{Llama 3 8B} end-to-end using \textbf{LoRA via Unsloth} and the Hugging Face PEFT/datasets libraries, integrating the model as a conversational chatbot for preliminary skin condition assessment.}
+            \vspace{15pt}
+            \resumeItem{Built a \textbf{CNN in PyTorch} for image-based skin condition classification and served the quantized model via \textbf{FastAPI} using GGUF format, balancing inference latency and deployment cost.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{CursOps} $|$ {Cursor SDK, Python, Telegram API, OpenClaw, Cloud VM Orchestration}}{2025}
+          \resumeItemListStart
+            \resumeItem{Designed the agent tool layer using \textbf{function calling and the OpenAI tools paradigm} to expose repository management, CI triggers, and sprint analytics as discrete callable skills, enabling the agent to compose multi-step workflows autonomously.}
+            \resumeItem{Built a Telegram-based agentic workflow platform with \textbf{Human-in-the-Loop (HITL)} validation checkpoints before tool execution, providing teams a Kanban-style interface for safe collaborative repository management.}
+            \resumeItem{Architected a flexible deployment layer supporting \textbf{Cursor Cloud VMs}, AWS/GCP instances, and self-hosted environments via secure remote execution, with OpenClaw automations for sprint delay analysis and productivity tracking.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Vishnu Billing} $|$ {React Native, Expo, Drizzle ORM, SQLite, Hermes Agent, MCP}}{2025}
+          \resumeItemListStart
+            \resumeItem{Integrated \textbf{Hermes Agent via MCP}, exposing SQLite business data as structured \textbf{tool endpoints}; the agent uses \textbf{function calling} to query invoices, inventory, and client analytics conversationally, delivering natural language business intelligence.}
+            \resumeItem{Built an offline-first cross-platform billing app using \textbf{React Native and Expo} with a type-safe local data layer via \textbf{Drizzle ORM and SQLite}, supporting invoice management, inventory tracking, and client dashboards.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{StemGenie} $|$ {Google Gemini, Python (Manim), Docker, React}}{2024}
+          \resumeItemListStart
+            \resumeItem{Built a \textbf{Generative AI video engine} that translates natural language into complex mathematical animations using Manim and Google Gemini, employing iterative \textbf{prompt orchestration} for high-fidelity code generation.}
+            \resumeItem{Engineered a \textbf{Dockerized sandbox} for isolated LLM-generated Python code execution, mitigating RCE risks during real-time video rendering, and integrated a live Browser IDE for iterative animation refinement.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%------CERTIFICATIONS-------
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item \href{https://drive.google.com/file/d/1yw5AxXAZOUSJTxKWSEX8IR7tFM1e1nyK/view?usp=sharing}{\textbf{AWS Certified Solutions Architect -- Associate} \hfill AWS | 2026}
+            \item \href{https://app.100xdevs.com/certificate/verify/HCR5SZML}{\textbf{Full Stack Web Development Cohort 0--100} \hfill 100xDevs | 2024}
+        }
+    \end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, TypeScript, SQL, Go, Bash} \\
+     \textbf{AI/ML \& GenAI}{: Semantic Kernel, LangChain, LangGraph, Hugging Face (transformers, PEFT), Unsloth, LoRA, PyTorch, MLflow} \\
+     \textbf{Vector Search \& RAG}{: Qdrant, Azure AI Search, function calling, prompt orchestration, MCP} \\
+     \textbf{Frontend \& Mobile}{: React.js, Next.js, React Native, Tailwind CSS} \\
+     \textbf{Backend \& Systems}{: Node.js, Express.js, FastAPI, Redis, Docker, Kubernetes, Cloudflare} \\
+     \textbf{Azure \& DevOps}{: Azure DevOps, Azure Container Apps, Azure Web Apps, AKS, ACR, Azure Monitor, Log Analytics, AWS} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+\end{document}

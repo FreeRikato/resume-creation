@@ -1,0 +1,209 @@
+%-------------------------
+% Resume in Latex - Tectonic Compatible
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      {\small#1} & {\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aravinthan R} \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +91 9080310713 ~
+    \href{mailto:aravinthanrc@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{aravinthanrc@gmail.com}} ~
+    \href{https://www.linkedin.com/in/aravinthan-r-97934b31b/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin}} ~
+    \href{https://github.com/FreeRikato}{\raisebox{-0.2\height}\faGithub\ \underline{github}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{
+DevOps Engineer with 1+ year of production experience in containerized deployments, CI/CD pipeline automation, and cloud infrastructure management. Proficient in Docker, Kubernetes, Helm, AWS, Redis, Python, and Bash with hands-on expertise in infrastructure-as-code, deployment orchestration, observability, and building fault-tolerant distributed systems. AWS Certified Solutions Architect with a strong foundation in backend systems, incident response, and cloud-native architecture.
+}
+\vspace{-12pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RootQuotient}{December 2024 -- Present}
+      {\textbf{Software Developer} $|$ Node.js, Redis, Docker, REST APIs, CI/CD, React Native}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Engineered high-performance \textbf{REST APIs} with optimized database queries and \textbf{Redis distributed caching} (TTL policies, eviction strategies), reducing response times by 30\% across high-traffic production endpoints.}
+        \resumeItem{Diagnosed and resolved a critical Android memory crash using \textbf{adb shell dumpsys}, memory profiler, and logcat analysis; patched the library to release memory under pressure, achieving a \textbf{99\% crash-free rate} and restoring production stability.}
+        \resumeItem{Managed \textbf{containerized service deployments} and environment configuration across development and production, establishing consistent infrastructure baselines and reducing deployment-related incidents.}
+        \resumeItem{Architected a \textbf{React Native--Unity bi-directional bridge} ensuring stable cross-platform releases on iOS and Android, applying release management practices to coordinate native and game-engine build pipelines.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{July 2023 -- December 2023}
+      {\textbf{Research Intern} $|$ Python, Automation, Scheduling Optimization}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Built \textbf{Python automation scripts} for dynamic certificate and event asset generation, eliminating manual bulk processing workflows and reducing turnaround time significantly.}
+        \resumeItem{Developed a \textbf{Deep Learning model} to predict optimal scheduling strategies for semiconductor manufacturing, cutting schedule generation time by 40\% over legacy manual methods.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+      {\textbf{StemGenie} $|$ {Python, Docker, Google Gemini, Manim, React}}{2024}
+      \resumeItemListStart
+        \resumeItem{Engineered a secure \textbf{Dockerized sandbox} using multi-stage builds and resource-capped containers for isolated execution of LLM-generated Python code, enforcing strict process and filesystem boundaries.}
+        \resumeItem{Designed the \textbf{container lifecycle management} layer -- provisioning, execution, teardown -- to support iterative code generation and live rendering without cross-container state leakage or port conflicts.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{CursOps} $|$ {Python, Telegram API, AWS, GCP, Cloud VM Orchestration, IaC}}{2025}
+      \resumeItemListStart
+        \resumeItem{Architected an \textbf{infrastructure-as-code framework} for repeatable VM provisioning with environment parity across development and production on \textbf{AWS, GCP}, and self-hosted deployments.}
+        \resumeItem{Built automated \textbf{deployment pipelines} with HITL validation gates, enabling teams to trigger, monitor, and roll back remote execution workflows through a structured Kanban interface.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{HackNova} $|$ {WebSockets, Redis, OWASP ZAP, Chrome Extension SDK}}{2025}
+      \resumeItemListStart
+        \resumeItem{Designed an \textbf{event-driven architecture} with WebSocket-to-queue bridging via \textbf{Redis Queues}, enabling horizontal scaling of vulnerability scanning workers without modifying the client-facing interface.}
+        \resumeItem{Integrated \textbf{OWASP ZAP} for automated JWT and URL interception, with AI-driven dashboards for vulnerability trend analysis and \textbf{continuous security monitoring} across recurring risk vectors.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{Mimir} $|$ {Chrome Extension SDK, React, PDF.js, IndexedDB}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built \textbf{concurrent extraction pipelines} with platform-aware parsers for YouTube, Reddit, Twitter, PDFs, and web pages, processing multiple sources in parallel using non-blocking worker threads.}
+        \resumeItem{Implemented an \textbf{LRU-eviction caching layer} with IndexedDB persistence for searchable history, optimizing read throughput and storage efficiency under sustained high-volume usage.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thiagarajar College Of Engineering}{October 2020 -- May 2025}
+      {M.Sc Data Science}{Madurai, Tamil Nadu}
+  \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item \href{https://drive.google.com/file/d/1yw5AxXAZOUSJTxKWSEX8IR7tFM1e1nyK/view?usp=sharing}{\textbf{AWS Certified Solutions Architect -- Associate} \hfill AWS | 2026}
+            \item \href{https://app.100xdevs.com/certificate/verify/HCR5SZML}{\textbf{Full Stack Web Development Cohort 0--100} \hfill 100xDevs | 2024}
+        }
+    \end{itemize}
+\vspace{-15pt}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{DevOps and Cloud}{: Docker, Docker Compose, Kubernetes, Helm, AWS (EC2, S3, IAM, CloudWatch, VPC), Cloudflare, Nginx, Linux, Bash} \\
+\textbf{CI/CD and IaC}{: GitHub Actions, Infrastructure-as-Code, VM Provisioning, Deployment Pipelines, Release Management} \\
+\textbf{Languages and Backend}{: Python, TypeScript, Node.js, Express.js, FastAPI, Go, SQL} \\
+\textbf{Observability and Security}{: CloudWatch, Redis, OWASP ZAP, adb, Memory Profiler, REST APIs, WebSockets, Git}
+}}
+\end{itemize}
+
+\end{document}

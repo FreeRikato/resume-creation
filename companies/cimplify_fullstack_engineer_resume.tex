@@ -1,0 +1,210 @@
+%-------------------------
+% Resume in Latex - Tectonic Compatible
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aravinthan R} \\ \vspace{1pt}
+    Chennai, India \\ \vspace{1pt}
+    \small
+    \faPhone\ +91 9080310713 ~
+    \href{mailto:aravinthanrc@gmail.com}{\faEnvelope\ \underline{aravinthanrc@gmail.com}} ~
+    \href{https://www.linkedin.com/in/aravinthan-r-97934b31b/}{\faLinkedin\ \underline{linkedin}} ~
+    \href{https://github.com/FreeRikato}{\faGithub\ \underline{github}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\noindent
+\textbf{Full-Stack Engineer} with \textbf{2+ years} building \textbf{user-facing applications, dashboards, and workflow interfaces} that make AI solutions usable and adoption-ready. Delivered production React Native apps, real-time analytics dashboards, and agentic workflow UIs across healthcare, education, and enterprise domains. Skilled in \textbf{React, Next.js, React Native, Node.js, Docker, and AWS} with a strong focus on \textbf{scalable UI systems} and end-to-end product delivery.
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RootQuotient}{December 2024 -- Present}
+      {\textbf{Software Developer} $|$ React Native, Node.js, Redis, LLMs}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Built an \textbf{AI-powered analytics dashboard} for PlayPixo exposing real-time user engagement, gameplay metrics, and LLM-generated insights giving non-technical stakeholders a clear, adoption-ready decision-making interface.}
+        \resumeItem{Engineered high-performance REST APIs for the \textbf{QCare app} using Node.js with strategic caching, reducing response times by \textbf{30\%} for high-traffic clinical endpoints.}
+        \resumeItem{Architected a \textbf{React Native--Unity bi-directional bridge} enabling seamless state synchronization between native mobile UI and Unity game assets, shipping a stable cross-platform experience on iOS and Android.}
+        \resumeItem{Received a company-wide \textbf{Impact Award} for stabilizing the core mobile app to a \textbf{99\% crash-free rate} through deep-dive Android memory profiling and root-cause analysis.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{July 2023 -- December 2023}
+      {\textbf{Research Intern} $|$ Python, Deep Learning, Workflow Automation}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Researched dynamic scheduling for semiconductor diffusion furnaces, modeling complex manufacturing constraints to optimize production throughput at enterprise scale.}
+        \resumeItem{Developed a \textbf{Deep Learning model} predicting optimal scheduling strategies (Greedy Heuristics) from historical job data, reducing schedule generation time by \textbf{40\%} over legacy manual methods.}
+        \resumeItem{Built Python \textbf{document automation workflows} for bulk personalized certificate and event card generation, eliminating manual asset production for institutional events.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+      {\textbf{Vishnu Billing} $|$ \emph{React Native, Expo, Drizzle ORM, SQLite, Hermes Agent, MCP}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built an offline-first cross-platform \textbf{business operations app} with comprehensive dashboards for invoices, inventory, and client management --- a complete adoption-ready UI layer for SME workflows.}
+        \resumeItem{Integrated \textbf{Hermes Agent} via the Model Context Protocol (MCP) to surface conversational business analytics, letting merchants query sales and inventory data through natural language without leaving the app}
+        \resumeItem{Architected a type-safe local data layer with \textbf{Drizzle ORM} and SQLite paired with \textbf{expo-router} for seamless multi-tab navigation and adaptive theming.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{CursOps} $|$ \emph{Cursor SDK, Python, Telegram API, LangGraph, Cloud VM Orchestration}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{Kanban-style agentic workflow interface} on Telegram enabling teams to manage multi-step repository execution, sprint tracking, and bottleneck detection with \textbf{Human-in-the-Loop (HITL)} checkpoints.}
+        \resumeItem{Designed the interaction model to abstract complex AI agent execution behind a familiar workflow UI, demonstrating how to make agentic automation \textbf{adoption-ready} for non-technical users.}
+        \resumeItem{Architected deployment across \textbf{Cursor Cloud VMs}, AWS/GCP, and self-hosted environments, ensuring the interface remained consistent regardless of backend execution target.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{Mimir} $|$ \emph{Chrome Extension SDK, React, PDF.js, IndexedDB}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{user-facing document extraction tool} as a Chrome extension, enabling batch text capture across YouTube, Reddit, Twitter, PDFs, and web pages via platform-aware parsers.}
+        \resumeItem{Implemented \textbf{IndexedDB-backed searchable history}, multi-format exports, and an LRU-cached concurrent extraction pipeline --- demonstrating scalable browser-native data handling for document AI workflows.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{StemGenie} $|$ \emph{Google Gemini, Python, Manim, Docker, FastAPI, React}}{2024}
+      \resumeItemListStart
+        \resumeItem{Delivered a full-stack AI product with a \textbf{React frontend and live Browser IDE}, providing users a real-time interface to prompt, generate, and iterate on LLM-produced mathematical animations.}
+        \resumeItem{Engineered a \textbf{Dockerized sandbox} for safe LLM code execution and a FastAPI backend, completing the full frontend-to-infrastructure stack from a single engineer.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thiagarajar College Of Engineering}{October 2020 -- May 2025}
+      {M.Sc Data Science}{Madurai, Tamil Nadu}
+  \resumeSubHeadingListEnd
+
+%------CERTIFICATIONS-------
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item \href{https://drive.google.com/file/d/1yw5AxXAZOUSJTxKWSEX8IR7tFM1e1nyK/view?usp=sharing}{\textbf{AWS Certified Solutions Architect -- Associate} \hfill AWS | 2026}
+            \item \href{https://app.100xdevs.com/certificate/verify/HCR5SZML}{\textbf{Full Stack Web Development Cohort 0--100} \hfill 100xDevs | 2024}
+        }
+    \end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{Frontend \& Mobile}{: React.js, Next.js, React Native, Expo, Tailwind CSS} \\
+\textbf{Backend \& Systems}{: Node.js, Express.js, FastAPI, Redis, Docker, Kubernetes, AWS, Cloudflare} \\
+\textbf{Languages}{: TypeScript, Python, SQL, Go, Bash} \\
+\textbf{AI \& Data}{: LangChain, MCP, TensorFlow, Pandas, Scikit-Learn, MLflow}
+}}
+\end{itemize}
+
+\end{document}
