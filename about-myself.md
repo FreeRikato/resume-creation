@@ -29,19 +29,25 @@ Full-Stack AI Engineer with 2+ years of experience building production-grade AI 
 ### RootQuotient (December 2024 -- Present)
 - **Role**: Software Developer
 - **Location**: Chennai, India
-- **Technologies**: Node.js, LLMs, Redis, React Native
+- **Technologies**: Node.js, TypeScript, PostgreSQL, TypeORM, RabbitMQ, Redis, Stripe, AWS (ECS, Lambda, SNS/SQS, EventBridge, Aurora, S3), React Native, Azure Monitor, Docker
 - **Key Contributions**:
-  - Engineered high-performance REST APIs for QCare using Node.js; optimized database queries and implemented caching strategies to reduce response times by 30% for high-traffic endpoints.
-  - Architected a React Native--Unity bi-directional bridge for the PlayPixo educational app, enabling seamless state management between native mobile UI and heavy Unity game assets on both iOS and Android.
+  - Designed and implemented Node.js microservices for QCare hostel management system; applied schema-level indexing and query optimization against a PostgreSQL database, cutting response times by 30% on high-traffic endpoints.
+  - Implemented versioned REST APIs with structured validation, pagination, error handling, and backward-compatible schema migrations using TypeORM with Makefile-driven migration workflows.
+  - Architected asynchronous background job pipelines using RabbitMQ for notification email delivery (SMTP) and agreement signature workflows, decoupling time-sensitive operations from synchronous request paths.
+  - Integrated Stripe for subscription billing in QCare: implemented payment webhooks, invoice generation, refund flows, and reconciliation jobs with audit-friendly financial records.
+  - Implemented JWT and OAuth 2.0 (Google, Facebook) authentication with cookie-backed session management; designed multi-tenant RBAC with role hierarchies (admin, staff, student, and more) governing workspace-level authorization across all QCare services.
+  - Maintained CI/CD pipelines on Azure and deployed backend workloads on AWS (ECS, Lambda, SNS/SQS, EventBridge, Aurora); managed secrets, IAM, and environment configuration for production deployments.
+  - Integrated Azure Monitor for centralized logging, alerting, metrics, and dashboards across QCare services for production observability.
+  - Architected a React Native--Unity bi-directional bridge for the PlayPixo educational app on AWS infrastructure, enabling seamless state management between native mobile UI and Unity game assets on iOS and Android.
   - Received a company-wide Impact Award for resolving a critical Android memory crash through deep-dive profiling and root-cause analysis, achieving a 99% crash-free rate and stabilizing the core mobile application.
 
 Context:
-Qcare is a hostel management system where i built APIs in Node.js as backend engineer and PlayPixo is a kids educational app where i integrated unity in react native. Faced with crashes on android with the integration due to memory in background, Used android studio profiler (memory tab) to track Unity's heap location, adb shell dumpsys meminfo to monitor per-process memory, adb logcat to catch SIGSEV crashes. Patched library to release memory under pressure and kill unity app memory instead of hiding it based on view. The GraphRAG implementation was for chatbot in Qcare to help students get better contextual answers from user activity, logs and documents then for PlayPixo the notification system was revamped with llm-assisted summaries
+QCare is a B2B SaaS hostel management platform where I built microservices in Node.js as backend engineer with PostgreSQL as the primary database. Implemented JWT + OAuth 2.0 (Google, Facebook) auth with cookie sessions. Built multi-tenant RBAC with distinct roles: super admin, hostel admin, warden, staff, and student — each with scoped permissions on workspace resources. Integrated Stripe for subscription billing including webhooks, invoices, refunds, and reconciliation. Used RabbitMQ for background jobs (SMTP notifications, agreement signature processing). Applied schema-level DB indexing, query optimization, Redis caching, and pagination on REST APIs. Ran schema migrations via TypeORM with Makefiles. Maintained CI/CD on Azure DevOps and deployed to AWS services including ECS (containerized services), Lambda (event-driven jobs), SNS/SQS (messaging), EventBridge (scheduled jobs), Aurora (managed Postgres), S3, with IAM and secrets management. Used Azure Monitor for logging, alerting, and dashboards. PlayPixo is a kids educational app on AWS where I integrated Unity in React Native. Faced with crashes on Android due to memory pressure in background, used Android Studio profiler (memory tab) to track Unity's heap location, adb shell dumpsys meminfo to monitor per-process memory, adb logcat to catch SIGSEGV crashes. Patched the library to release memory under pressure and kill Unity app memory instead of hiding it based on view. The GraphRAG implementation was for a chatbot in QCare to help students get better contextual answers from user activity, logs, and documents. For PlayPixo the notification system was revamped with LLM-assisted summaries.
 
 ### Indian Institute of Science (IISc) (July 2023 -- December 2023)
 - **Role**: Research Intern
 - **Location**: Bangalore, India
-- **Technologies**: Python, Deep Learning, Scheduling Optimization
+- **Technologies**: Python, Deep Learning, Scheduling Optimization, WandB
 - **Key Contributions**:
   - Researched dynamic scheduling methodologies for semiconductor diffusion furnaces, modeling complex manufacturing constraints to optimize production throughput.
   - Developed a Deep Learning model to analyze historical job data and predict optimal scheduling strategies (Greedy Heuristics), reducing schedule generation time by 40% over legacy manual methods.
@@ -50,8 +56,8 @@ Qcare is a hostel management system where i built APIs in Node.js as backend eng
 ## Projects
 
 ### DermAI (2024)
-- **Technologies**: Python, PyTorch, Hugging Face (transformers, PEFT, datasets), Unsloth, LoRA, Llama 3 8B, CNN, Tornado, GGUF
-- **Description**: Fine-tuned Llama 3 8B end-to-end using LoRA via Unsloth on a curated medical dermatology dataset, using the Hugging Face PEFT and datasets libraries for data preprocessing and efficient adapter training. Built a CNN in PyTorch for image-based skin condition classification. Integrated the fine-tuned LLM as a conversational diagnostic chatbot for preliminary dermatology assessment. Exported model to GGUF format for quantized inference and served via a Tornado async web server to balance latency and cost.
+- **Technologies**: Python, PyTorch, Hugging Face (transformers, PEFT, datasets), Unsloth, LoRA, Llama 3 8B, CNN, Tornado, GGUF, DSPy, LangGraph, Langfuse
+- **Description**: Fine-tuned Llama 3 8B end-to-end using LoRA via Unsloth on a curated medical dermatology dataset, using the Hugging Face PEFT and datasets libraries for data preprocessing and efficient adapter training. Built a CNN in PyTorch for image-based skin condition classification. Used DSPy to optimize prompting pipelines for the diagnostic reasoning chain. Orchestrated multi-step diagnostic workflows using LangGraph, enabling structured agent control flow between image classification, retrieval, and LLM reasoning stages. Integrated Langfuse for end-to-end LLM observability — tracing inference calls, monitoring latency, and tracking prompt quality across evaluation runs. Exported model to GGUF format for quantized inference and served via a Tornado async web server to balance latency and cost.
 
 ### Mimir (2025)
 - **Technologies**: Chrome Extension SDK, React, PDF.js, IndexedDB
@@ -68,10 +74,6 @@ Qcare is a hostel management system where i built APIs in Node.js as backend eng
 ### Financial Trading Analyst (2025)
 - **Technologies**: Python, Google ADK, Gemini 2.5 Flash, BigQuery, AsyncIO
 - **Description**: Architected a multi-agent GenAI pipeline using Google ADK's SequentialAgent with three specialized LLM agents: a real-time news researcher (grounded via Google Search), a quantitative analyst querying historical BigQuery patterns, and a lead synthesizer producing structured trade recommendations. Leveraged ADK session state and output_key bindings for context isolation across agents, ensuring deterministic orchestration without LLM-driven routing and preventing cross-agent history contamination. Executed the pipeline asynchronously using Runner.run_async with InMemorySessionService, enabling non-blocking multi-turn agent execution with Gemini 2.5 Flash as the underlying model.
-
-### GraphGuard (2025)
-- **Technologies**: Python, PyTorch, PyTorch Geometric (PyG), GraphSAGE, GNN, Yelp-Fraud dataset
-- **Description**: Built a Graph Neural Network fraud detection system on the Yelp-Fraud dataset using PyTorch Geometric. Modeled user-review-product relationships as a heterogeneous graph and trained a GraphSAGE model to classify fraudulent reviews by aggregating neighborhood features across graph edges. Addressed severe class imbalance using weighted loss and oversampling strategies. Evaluated with AUC-ROC and F1 on the minority fraud class, benchmarking against MLP and logistic regression baselines to validate the value of structural graph features for fraud signal.
 
 ### HackNova (2025)
 - **Technologies**: WebSockets, Redis, OWASP ZAP, Chrome Extension SDK
@@ -105,4 +107,4 @@ FastAPI, GGUF quantization, llama-cpp-python, Docker, LangChain
 React.js, Next.js, React Native, Tailwind CSS
 
 ### Backend & Systems
-Node.js, Express.js, FastAPI, Redis, Docker, Kubernetes, AWS, Cloudflare
+Node.js, Express.js, FastAPI, PostgreSQL, Prisma ORM, Redis, RabbitMQ, Docker, Kubernetes, AWS, Azure, Cloudflare

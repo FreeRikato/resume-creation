@@ -1,0 +1,213 @@
+%-------------------------
+% Resume in Latex - Tectonic Compatible
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aravinthan R} \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +91 9080310713 ~
+    \href{mailto:aravinthanrc@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{aravinthanrc@gmail.com}} ~
+    \href{https://www.linkedin.com/in/aravinthan-r-97934b31b/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin}} ~
+    \href{https://github.com/FreeRikato}{\raisebox{-0.2\height}\faGithub\ \underline{github}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\noindent
+\textbf{Software Engineer} with \textbf{2+ years} of professional experience building distributed, high-performance backend systems using object-oriented design principles and modern SDLC practices across the full development lifecycle. Brings direct semiconductor domain exposure from IISc research on diffusion furnace scheduling, strong debugging instincts in complex multi-process Linux environments, and a demonstrated ability to conduct architecture trade-off studies and translate abstract requirements into robust, scalable solutions. Leverages AI-assisted development tools daily to improve coding efficiency, explore design alternatives, and tackle complex technical challenges under real delivery constraints. Proven track record of collaborating with cross-functional teams spanning engineering, product, and research to drive measurable improvements from design through deployment.
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RootQuotient}{December 2024 -- Present}
+      {\textbf{Software Developer} $|$ Node.js, PostgreSQL, RabbitMQ, Redis, React Native}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Designed and implemented Node.js microservices for a distributed hostel management platform; applied schema-level indexing and query optimization against PostgreSQL, cutting response times by \textbf{30\%} on high-traffic endpoints.}
+        \resumeItem{Architected asynchronous multi-process pipelines using \textbf{RabbitMQ} for notification delivery (SMTP) and agreement signature workflows, decoupling time-sensitive operations from synchronous request paths and improving system reliability.}
+        \resumeItem{Received a company-wide \textbf{Impact Award} for diagnosing a critical Android memory crash: used Android Studio Memory Profiler, \texttt{adb shell dumpsys meminfo}, and \texttt{adb logcat} to trace SIGSEGV crashes in a multi-process Linux environment, patched the Unity library to release memory under pressure, and achieved a \textbf{99\%} crash-free rate.}
+        \resumeItem{Implemented JWT-based authentication with cookie-backed session management; integrated \textbf{Azure Monitor} for centralized logging, alerting, and production observability across distributed services.}
+        \resumeItem{Architected a React Native--Unity bi-directional bridge for a cross-platform educational app, enabling deterministic state management between native mobile UI and Unity game assets on iOS and Android.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{July 2023 -- December 2023}
+      {\textbf{Research Intern} $|$ Python, Deep Learning, Scheduling Optimization}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Researched dynamic scheduling for \textbf{semiconductor diffusion furnaces}, modeling complex manufacturing constraints including batch sequencing, furnace capacity, and thermal cycle dependencies to optimize production throughput.}
+        \resumeItem{Developed a \textbf{Deep Learning model} (Python) to analyze historical job data and predict optimal Greedy Heuristic scheduling strategies, reducing schedule generation time by \textbf{40\%} over legacy manual methods.}
+        \resumeItem{Collaborated with domain experts to translate abstract manufacturing constraints into concrete algorithmic designs, applying data structures and heuristic optimization techniques to model furnace scheduling as a constrained combinatorial problem.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+      {\textbf{Financial Trading Analyst} $|$ \emph{Python, Google ADK, Gemini 2.5 Flash, BigQuery, AsyncIO}}{2025}
+      \resumeItemListStart
+        \resumeItem{Architected a \textbf{multi-agent distributed pipeline} using Google ADK's SequentialAgent with three specialized LLM agents: a real-time news researcher, a quantitative analyst querying BigQuery historical data, and a synthesizer producing structured trade recommendations.}
+        \resumeItem{Leveraged ADK session state and output\_key bindings for strict context isolation across agents, ensuring \textbf{deterministic orchestration} without LLM-driven routing and preventing cross-agent state contamination.}
+        \resumeItem{Executed the pipeline asynchronously using \texttt{Runner.run\_async} with InMemorySessionService, enabling \textbf{non-blocking multi-turn agent execution} and demonstrating practical use of AI-assisted development tooling in production workflows.}
+        \resumeItem{Evaluated design alternatives between parallel and sequential agent orchestration; selected SequentialAgent to eliminate non-deterministic LLM-driven routing, trading some throughput for \textbf{guaranteed output consistency} and reduced technical risk.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{HackNova} $|$ \emph{WebSockets, Redis, OWASP ZAP, Chrome Extension SDK}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{real-time security platform} using WebSockets and Redis Queues to offload vulnerability scanning to background workers, maintaining zero-latency UI performance under concurrent scanning load.}
+        \resumeItem{Integrated \textbf{OWASP ZAP} for automated JWT and URL interception across multi-process request flows, with dashboards surfacing AI-driven vulnerability trend analysis and recurring risk detection.}
+        \resumeItem{Conducted trade-off analysis between in-process synchronous scanning and Redis-backed worker offloading; the asynchronous architecture eliminated blocking I/O on the extension's main thread, reducing P99 UI latency under concurrent scanning load.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{StemGenie} $|$ \emph{Python, Google Gemini, Manim, Docker, React}}{2024}
+      \resumeItemListStart
+        \resumeItem{Engineered a secure \textbf{Dockerized sandbox} for isolated execution of LLM-generated Python code, addressing the core system-design challenge of safely running arbitrary code in a contained multi-process environment.}
+        \resumeItem{Developed a generative video engine converting natural language into mathematical animations via Manim and Gemini with iterative prompting; integrated a live Browser IDE for real-time refinement, demonstrating end-to-end AI-assisted product development.}
+        \resumeItem{Identified the technical risk of executing LLM-generated code directly on the host; proposed container isolation with CPU and memory resource constraints as the mitigation strategy, preventing runaway processes from destabilizing the host system.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{Bucky} $|$ \emph{Python, PySpark, XGBoost, Scikit-Learn, MLflow, Pandas, React}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{PySpark distributed pipeline} to ingest and process banking transaction data, structuring raw financial records into an analytics-ready format demonstrating practical distributed data-system design.}
+        \resumeItem{Trained an \textbf{XGBoost regression model} with Linear Regression as a baseline; logged hyperparameters, RMSE and MAE metrics, and model artifacts across experiments using \textbf{MLflow} for systematic iteration and reproducibility.}
+        \resumeItem{Applied SDLC best practices including iterative model versioning and experiment tracking, enabling reproducible comparisons across hyperparameter configurations and structured progression from baseline to production-ready model.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thiagarajar College Of Engineering}{October 2020 -- May 2025}
+      {M.Sc Data Science}{Madurai, Tamil Nadu}
+  \resumeSubHeadingListEnd
+
+%------CERTIFICATIONS-------
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item \href{https://drive.google.com/file/d/1yw5AxXAZOUSJTxKWSEX8IR7tFM1e1nyK/view?usp=sharing}{\textbf{AWS Certified Solutions Architect -- Associate} \hfill AWS | 2026}
+            \item \href{https://app.100xdevs.com/certificate/verify/HCR5SZML}{\textbf{Full Stack Web Development Cohort 0--100} \hfill 100xDevs | 2024}
+        }
+    \end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{Languages}{: Python, TypeScript, SQL, Go, Bash} \\
+\textbf{Systems \& Distributed}{: Node.js, RabbitMQ, Redis, PostgreSQL, Docker, Kubernetes, PySpark, AsyncIO} \\
+\textbf{AI \& ML}{: PyTorch, TensorFlow, Hugging Face, LangChain, Google ADK, MLflow, Scikit-Learn, Pandas} \\
+\textbf{Frontend \& Mobile}{: React.js, Next.js, React Native, Tailwind CSS} \\
+\textbf{Cloud \& Observability}{: AWS (Solutions Architect), Azure Monitor, Cloudflare}
+}}
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,223 @@
+%-------------------------
+% Resume in Latex - Tectonic Compatible
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+% Removed: fontawesome5 (crashes Tectonic), \input{glyphtounicode}, \pdfgentounicode=1
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aravinthan R} \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +91 9080310713 ~
+    \href{mailto:aravinthanrc@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{aravinthanrc@gmail.com}} ~
+    \href{https://www.linkedin.com/in/aravinthan-r-97934b31b/}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin}} ~
+    \href{https://github.com/FreeRikato}{\raisebox{-0.2\height}\faGithub\ \underline{github}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\noindent
+\textbf{Full-Stack Software Engineer} with \textbf{2+ years} of experience designing and
+shipping high-performance, browser-native web applications alongside production SaaS
+backends. Proficient in \textbf{TypeScript, React, Node.js, and modern web platform APIs};
+delivered developer-facing Chrome extensions, AI-integrated analytics dashboards, and
+scalable microservices serving real users across education, security, and data domains.
+Experienced building \textbf{AI-enabled developer tools} that combine large language models
+with responsive browser interfaces: from real-time animation IDEs to conversational
+analytics platforms. Comfortable spanning the full stack, from designing extensible React
+frontends and engineering reliable backend services to wiring up cloud observability on
+\textbf{Azure}. Brings a product-minded approach shaped by close collaboration with designers
+and stakeholders, a deep curiosity for tackling hard problems, and a strong bias toward
+\textbf{customer empathy} and measurable impact.
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RootQuotient}{December 2024 -- Present}
+      {\textbf{Software Developer} $|$ Node.js, TypeScript, React Native, PostgreSQL, Azure}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Engineered full-stack REST APIs for \textbf{QCare SaaS} using Node.js and PostgreSQL; applied schema-level indexing and query optimization to cut response times by \textbf{30\%} on high-traffic endpoints.}
+        \resumeItem{Architected asynchronous background job pipelines using \textbf{RabbitMQ} for email notification delivery and agreement signature workflows, decoupling time-sensitive operations from synchronous request paths.}
+        \resumeItem{Integrated \textbf{Azure Monitor} for centralized logging, alerting, and production observability across QCare services, enabling rapid incident detection and resolution.}
+        \resumeItem{Architected a \textbf{React Native--Unity bi-directional bridge} for the PlayPixo educational app, enabling seamless state synchronization between native mobile UI and heavy Unity rendering assets on iOS and Android.}
+        \resumeItem{Received a company-wide \textbf{Impact Award} for resolving a critical Android memory crash through deep-dive profiling and root-cause analysis, achieving a \textbf{99\%} crash-free rate.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{July 2023 -- December 2023}
+      {\textbf{Research Intern} $|$ Python, Deep Learning, Scheduling Optimization}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Developed a \textbf{Deep Learning model} to analyze historical job data and predict optimal scheduling strategies (Greedy Heuristics), reducing schedule generation time by \textbf{40\%} over legacy manual methods.}
+        \resumeItem{Built Python automations for dynamic personalized certificate and event card generation, streamlining bulk asset workflows for institutional events.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+
+  \resumeProjectHeading
+      {\textbf{Mimir} $|$ \emph{Chrome Extension SDK, React, TypeScript, PDF.js, IndexedDB}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built a production-ready browser extension using \textbf{React and Chrome Extension SDK} for batch content extraction across YouTube, Reddit, Twitter, PDFs, and web pages with specialized platform-aware parsers.}
+        \resumeItem{Engineered an \textbf{IndexedDB-backed searchable history} system with an LRU-eviction caching layer and concurrent extraction pipelines, maintaining zero-latency UI responsiveness during heavy batch operations.}
+        \resumeItem{Designed an extensible, \textbf{platform-aware parser registry} where each content source ships as an independent adapter, enabling new integrations without modifying core extraction logic; paired with a multi-format export system for downstream developer workflows.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{StemGenie} $|$ \emph{React, Google Gemini, Python (Manim), Docker}}{2024}
+      \resumeItemListStart
+        \resumeItem{Developed an \textbf{AI-enabled browser IDE} backed by Google Gemini that converts natural language into advanced mathematical animations via Manim, with a \textbf{React} frontend for real-time animation refinement.}
+        \resumeItem{Engineered a secure \textbf{Dockerized sandbox} for isolated execution of LLM-generated Python code, enabling reproducible animation rendering with iterative prompting workflows.}
+        \resumeItem{Implemented a \textbf{persistent iterative prompting workflow} that carries conversation context across Gemini interactions, allowing users to progressively refine animations through follow-up natural language instructions without leaving the browser session.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{HackNova} $|$ \emph{Chrome Extension SDK, React, WebSockets, Redis}}{2025}
+      \resumeItemListStart
+        \resumeItem{Built a real-time security \textbf{browser extension} using WebSockets and Redis queues to offload vulnerability scanning asynchronously, maintaining zero-latency UI performance in the browser.}
+        \resumeItem{Delivered \textbf{AI-driven analytics dashboards} for vulnerability trend analysis and recurring risk detection, integrating OWASP ZAP for automated JWT and URL interception.}
+        \resumeItem{Architected a producer-consumer model where the Chrome extension acts as a lightweight \textbf{browser-side client} and Redis queues serve as the coordination layer, allowing concurrent vulnerability scans to run in isolation without blocking page interactions.}
+      \resumeItemListEnd
+      \vspace{-13pt}
+
+  \resumeProjectHeading
+      {\textbf{Bucky} $|$ \emph{React, PySpark, XGBoost, MLflow, Scikit-Learn, Pandas}}{2025}
+      \resumeItemListStart
+        \resumeItem{Delivered a \textbf{React analytics dashboard} with spending trends, investment projections, and category-level breakdowns, processing personal banking transaction data through a PySpark ETL pipeline.}
+        \resumeItem{Trained an \textbf{XGBoost} regression model for investment growth prediction, tracking hyperparameters and RMSE/MAE metrics across experiments using \textbf{MLflow} for systematic iteration.}
+        \resumeItem{Architected the full data estate: raw bank statements ingested via \textbf{PySpark}, transformed into an analytics-ready schema, and surfaced through a \textbf{React} frontend with dynamic category filters and drill-down views for a self-service financial analytics experience.}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thiagarajar College Of Engineering}{October 2020 -- May 2025}
+      {M.Sc Data Science}{Madurai, Tamil Nadu}
+  \resumeSubHeadingListEnd
+
+%------CERTIFICATIONS-------
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item \href{https://drive.google.com/file/d/1yw5AxXAZOUSJTxKWSEX8IR7tFM1e1nyK/view?usp=sharing}{\textbf{AWS Certified Solutions Architect -- Associate} \hfill AWS | 2026}
+            \item \href{https://app.100xdevs.com/certificate/verify/HCR5SZML}{\textbf{Full Stack Web Development Cohort 0--100} \hfill 100xDevs | 2024}
+        }
+    \end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+\textbf{Languages}{: TypeScript, JavaScript, Python, SQL, Go, Bash} \\
+\textbf{Frontend \& Browser}{: React.js, Next.js, React Native, HTML/CSS, Tailwind CSS, Chrome Extension SDK, WebSockets} \\
+\textbf{Backend \& Data}{: Node.js, Express.js, FastAPI, PostgreSQL, Prisma ORM, Redis, RabbitMQ, PySpark} \\
+\textbf{Cloud \& DevOps}{: Azure Monitor, AWS, Docker, Kubernetes, Cloudflare}
+}}
+\end{itemize}
+
+\end{document}

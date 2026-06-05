@@ -1,0 +1,200 @@
+%-------------------------
+% Resume in Latex - Tectonic Compatible
+%------------------------
+
+\documentclass[letterpaper,12pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      {\small#1} & {\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Aravinthan R} \\ \vspace{1pt}
+    Chennai, India \\ \vspace{1pt}
+    \small
+    \faPhone\ +91 9080310713 ~
+    \href{mailto:aravinthanrc@gmail.com}{\faEnvelope\ \underline{aravinthanrc@gmail.com}} ~
+    \href{https://www.linkedin.com/in/aravinthan-r-97934b31b/}{\faLinkedin\ \underline{linkedin}} ~
+    \href{https://github.com/FreeRikato}{\faGithub\ \underline{github}}
+    \vspace{-8pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\noindent
+\textbf{Backend Software Engineer} with \textbf{2+ years} of professional experience designing and operating \textbf{Node.js/Express RESTful APIs} and microservices backed by polyglot storage (MongoDB, PostgreSQL, Redis). \textbf{AWS Certified Solutions Architect} with working knowledge of DynamoDB access patterns, IAM, CloudWatch, and ECS. Proven track record of performance optimization, structured testing with \textbf{Jest}, CI/CD delivery via \textbf{Azure Pipelines}, and resolving high-severity production incidents with measurable impact.
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RootQuotient}{December 2024 -- Present}
+      {\textbf{Software Developer} $|$ Node.js, Express.js, MongoDB, PostgreSQL, Redis, Jest}{Chennai, India}
+      \resumeItemListStart
+        \resumeItem{Designed and maintained \textbf{RESTful APIs} for QCare hostel management SaaS using \textbf{Node.js and Express}; modeled flexible document schemas in \textbf{MongoDB} for student activity logs and institutional records, and relational transactional data in \textbf{PostgreSQL}; applied \textbf{Redis caching} strategies to reduce API response times by \textbf{30\%} under high-traffic load.}
+        \resumeItem{Authored \textbf{Jest unit and integration test suites} covering API endpoints, database query logic, and caching behavior; wired test execution into \textbf{Azure Pipelines CI/CD} to enforce quality gates on every pull request before merge.}
+        \resumeItem{Received a company-wide \textbf{Impact Award} for diagnosing and resolving a critical Android memory crash through systematic profiling and root-cause analysis, achieving a \textbf{99\% crash-free rate} and restoring production system reliability.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Indian Institute of Science (IISc)}{July 2023 -- December 2023}
+      {\textbf{Research Intern} $|$ Python, Deep Learning, Scheduling Optimization}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Researched dynamic scheduling methodologies for semiconductor diffusion furnaces, modeling complex manufacturing constraints using \textbf{Python} to optimize production throughput.}
+        \resumeItem{Developed a \textbf{Deep Learning pipeline} to analyze historical job data and predict optimal scheduling strategies (Greedy Heuristics), reducing schedule generation time by \textbf{40\%} over legacy manual methods.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{HackNova} $|$ {Node.js, WebSockets, Redis, OWASP ZAP, Chrome Extension SDK}}{2025}
+          \resumeItemListStart
+            \resumeItem{Architected a \textbf{Redis queue-based async background processing} layer to offload intensive vulnerability scans from the request path, maintaining zero-latency UI performance under concurrent load.}
+            \resumeItem{Integrated \textbf{OWASP ZAP} for automated JWT and URL interception alongside AI-driven dashboards for vulnerability trend analysis and recurring risk pattern detection.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{CursOps} $|$ {Python, Telegram API, AWS, GCP, Cloud VM Orchestration}}{2025}
+          \resumeItemListStart
+            \resumeItem{Architected a \textbf{cloud-native workflow platform} with flexible deployment across \textbf{AWS, GCP, and self-hosted environments} using human-in-the-loop (HITL) validation and Kanban-style execution queues.}
+            \resumeItem{Built \textbf{CI/CD-style orchestration pipelines} for repository management via OpenClaw integrations, reducing manual deployment overhead and enabling asynchronous team collaboration.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+
+      \resumeProjectHeading
+          {\textbf{Vishnu Billing} $|$ {React Native, Expo, Drizzle ORM, SQLite, MCP}}{2025}
+          \resumeItemListStart
+            \resumeItem{Implemented a \textbf{type-safe relational data layer} using Drizzle ORM with schema migrations, enforcing data integrity across invoices, inventory, and client records in an offline-first cross-platform application.}
+            \resumeItem{Integrated Hermes Agent via \textbf{MCP} to expose structured business data through a conversational query interface, enabling natural language analytics over the local database without a remote backend.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thiagarajar College Of Engineering}{October 2020 -- May 2025}
+      {M.Sc Data Science}{Madurai, Tamil Nadu}
+  \resumeSubHeadingListEnd
+
+%------CERTIFICATIONS-------
+\section{Certifications}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{
+            \item \href{https://drive.google.com/file/d/1yw5AxXAZOUSJTxKWSEX8IR7tFM1e1nyK/view?usp=sharing}{\textbf{AWS Certified Solutions Architect -- Associate} \hfill AWS | 2026} \\
+            \small{Covers DynamoDB access patterns (partition/sort key design, GSIs/LSIs, WCU/RCU provisioning), IAM least-privilege policies, VPC networking, EC2/ECS/EKS compute, API Gateway, and CloudWatch observability.}
+            \item \href{https://app.100xdevs.com/certificate/verify/HCR5SZML}{\textbf{Full Stack Web Development Cohort 0--100} \hfill 100xDevs | 2024}
+        }
+    \end{itemize}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: TypeScript, JavaScript, Python, SQL, Bash} \\
+     \textbf{Backend \& APIs}{: Node.js, Express.js, RESTful APIs, Redis (caching, pub/sub, queues), MongoDB, PostgreSQL} \\
+     \textbf{DevOps \& Cloud}{: Docker, Kubernetes, AWS (IAM, EC2/ECS, CloudWatch, API Gateway), Azure Pipelines, CI/CD} \\
+     \textbf{Testing \& Observability}{: Jest, unit/integration testing, structured logging} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+\end{document}
